@@ -1,0 +1,7 @@
+echo "# Cybersecurity-capstone-projects" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M Cybersecurity-Projects
+git remote add origin https://github.com/henryonyekachim/Cybersecurity-capstone-projects.git
+git push -u origin Cybersecurity-Projects
